@@ -113,7 +113,15 @@ export default function Contact() {
           {/* Store Details */}
           <div className="contact__details">
             <div className="contact__map-placeholder">
-              <span>🗺️ Map preview placeholder</span>
+              <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.5919219452825!2d80.27032!3d13.0827!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a52600c8e5e5e5d%3A0x3a52600c8e5e5e5d!2s221B%20Market%20Street%2C%20Chennai%2C%20Tamil%20Nadu%20600001!5e0!3m2!1sen!2sin!4v1234567890"
+                width="100%" 
+                height="400" 
+                style={{ border: 0 }} 
+                allowFullScreen="" 
+                loading="lazy" 
+                referrerPolicy="no-referrer-when-downgrade"
+              ></iframe>
             </div>
             <ul className="contact__info-list">
               {storeDetails.map((item) => (
